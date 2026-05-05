@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header>
+    <h1>Login</h1>
+</header>
+
+<section class="form">
+
+    <form onsubmit="return login()">
+        <input type="text" id="email" placeholder="Email" required><br><br>
+        <input type="password" id="password" placeholder="Password" required><br><br>
+        
+        <button type="submit">Login</button>
+    </form>
+
+    <br><br>
+    <a href="home.html">Kembali</a>
+
+</section>
+
+<script>
+function login() {
+    var email = document.getElementById("email").value;
+    var password = document.getElementById("password").value;
+
+    if(email === "" || password === "") {
+        alert("Harap isi semua data!");
+        return false;
+    }
+
+    alert("Login berhasil!");
+    window.location.href = "home.html"; 
+    return false;
+}
+</script>
+
+<footer>
+    <p>© 2026 Crowdfunding Sosial</p>
+</footer>
+
+</body>
+</html>
